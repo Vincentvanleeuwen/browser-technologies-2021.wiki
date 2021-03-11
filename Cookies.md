@@ -66,8 +66,11 @@ Ter referentie:
 ## Uitzetten van cookies
 
 Het uitzetten van cookies is zeer gemakkelijk. 
+
 In Chrome, open simpelweg je instellingen via het menu rechts boven.
+
 Onder het Privacy kopje staat "cookies en andere site data" klik hierop.
+
 Hier kun je aangeven welke cookies je toestaat of niet.
 
 ## Bronnen
