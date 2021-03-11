@@ -35,7 +35,7 @@ Als je erg op je privacy bent is het niet verstandig om cookies te gebruiken. De
 
 ### Amazon
 Laten we beginnen met een bekende, amazon.nl.
-![Amazon zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/amazon1.png?raw=true)
+![Amazon zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/amazon1.jpg?raw=true)
 Op het eerste gezicht lijkt er niet zo veel aan de hand, tot dat je probeert om de cookie melding uit te schakelen- dat kan niet.
 Wanneer je vervolgens verder kijkt en een mooi product hebt gevonden om te kopen klik je op bestellen en krijg je dit scherm te zien:
  
