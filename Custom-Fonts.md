@@ -51,7 +51,7 @@ Open je console, in de console open het menu met de drie puntjes, vervolgens ope
 Hier kun je aangeven geen local fonts te willen zien.
 
 
-
+## Bronnen 
 [Disable web fonts in google chrome](https://msfn.org/board/topic/176837-disable-web-fonts-in-google-chromemozilla-firefox/)
 
 [How to turn off local fonts to test google fonts](https://stackoverflow.com/questions/33205574/how-to-turn-off-local-fonts-to-test-google-fonts)
