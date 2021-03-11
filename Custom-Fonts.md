@@ -1,4 +1,4 @@
-### Custom Fonts uitschakelen op Google Chrome
+### Wat zijn Custom Fonts?
 
 Custom fonts zijn lettertypes die je extern in laad op een website. 
 Denk hierbij bijvoorbeeld aan Google Fonts
@@ -15,7 +15,7 @@ of aan @font-face
 ```
 en andere manieren om lettertypes in te laden.
 
-## Mogelijke problemen
+## Mogelijke problemen bij het uitschakelen van custom fonts
 
 Het zou er voor kunnen zorgen dat het er iets minder gelikt uit zou kunnen zien dan zou horen.
 Er zou bijvoorbeeld wat tekst uit een vlak kunnen lopen, of dat er te veel witruimte op een plek ontstaat. 
