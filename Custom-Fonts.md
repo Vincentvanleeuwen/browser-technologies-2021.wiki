@@ -1,13 +1,35 @@
-### Fonts uitschakelen op Google Chrome
+### Custom Fonts uitschakelen op Google Chrome
 
+Custom fonts zijn lettertypes die je extern in laad op een website. 
+Denk hierbij bijvoorbeeld aan google fonts
+```html
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+```
+@font-face 
+```css
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Regular-webfont.woff2") format("woff2"),
+       url("/fonts/OpenSans-Regular-webfont.woff") format("woff");
+}
+```
+en andere manieren om lettertypes in te laden.
 
+## Hoe schakel je fonts uit?
 
+Er zijn een aantal manieren. Het makkelijkste is om gebruik te maken van de extension uBlock origin.
+[uBlock Origin Interface]()
+Je kunt de extension openen via het icoon vlak naast het menu rechtsboven.
+Vervolgens kun je op het icoon met de letters klikken om remote fonts uit te schakelen.
+
+Om te checken hoeveel tijdsverschil er in zit kun je gebruik maken van de console. Open de network tab en ga naar de tab 'fonts'
+Je ziet hier nu alle fonts die worden ingeladen door de website.
+Door rechtermuisknop op een font te klikken en op block url te klikken zorg je ervoor dat het font geblokkeerd wordt.
+
+Als je alleen local fonts (@font-face) wilt uitschakelen kun je ook gebruik maken van de console.
 Open je console, in de console open het menu met de drie puntjes, vervolgens open je more tools en klik je op renderer.
-Hier kunnen wij aangeven geen local fonts te willen zien. (@font-face)
+Hier kun je aangeven geen local fonts te willen zien.
 
-" --disable-remote-fonts" zonder quotes achter de chrome launch path zou moeten werken, helaas werkt het niet.
-
-Om remote fonts uit te zetten kun je ook gebruik maken van uBlock origin.
 
 
 [Disable web fonts in google chrome](https://msfn.org/board/topic/176837-disable-web-fonts-in-google-chromemozilla-firefox/)
