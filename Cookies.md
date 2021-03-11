@@ -44,7 +44,7 @@ Je kunt dus letterlijk geen producten bestellen als je cookies blokkeert op je b
 
 ### Reddit
 Reddit is een forum met veel verschillende onderwerpen. De site zonder cookies ziet er dus heel anders uit dan de site met cookies.
-![Reddit zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/reddit1.png?raw=true)
+![Reddit zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/reddit.png?raw=true)
 
 Als je reddit opent zonder cookies zie je dus een aantal grijze vlakken waar helemaal niks in staat. Alleen de non-gepersonaliseerde elementen staan op de pagina.
 Even ter referentie, de website wanneer cookies aanstaan:
