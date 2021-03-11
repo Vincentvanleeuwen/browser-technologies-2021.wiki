@@ -11,4 +11,5 @@ Om remote fonts uit te zetten kun je ook gebruik maken van uBlock origin.
 
 
 [Disable web fonts in google chrome](https://msfn.org/board/topic/176837-disable-web-fonts-in-google-chromemozilla-firefox/)
+
 [How to turn off local fonts to test google fonts](https://stackoverflow.com/questions/33205574/how-to-turn-off-local-fonts-to-test-google-fonts)
