@@ -6,6 +6,7 @@ Open je console, in de console open het menu met de drie puntjes, vervolgens ope
 Hier kunnen wij aangeven geen local fonts te willen zien. (@font-face)
 
 " --disable-remote-fonts" zonder quotes achter de chrome launch path zou moeten werken, helaas werkt het niet.
+
 Om remote fonts uit te zetten kun je ook gebruik maken van uBlock origin.
 
 
