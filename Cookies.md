@@ -63,6 +63,13 @@ De site denkt dat we een oude browser gebruiken omdat we cookies blokkeren, daar
 Ter referentie:
 ![TinyPNG met cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/tinypng.png?raw=true)
 
+## Uitzetten van cookies
+
+Het uitzetten van cookies is zeer gemakkelijk. 
+In Chrome, open simpelweg je instellingen via het menu rechts boven.
+Onder het Privacy kopje staat "cookies en andere site data" klik hierop.
+Hier kun je aangeven welke cookies je toestaat of niet.
+
 ## Bronnen
 [What Are Cookies & Why Are They Important](https://www.websitepolicies.com/blog/cookies#:~:text=The%20stolen%20cookies%20allow%20the,personal%20information%20to%20malicious%20users.)
 
