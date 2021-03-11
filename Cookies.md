@@ -71,7 +71,7 @@ In Chrome, open simpelweg je instellingen via het menu rechts boven.
 
 Onder het Privacy kopje staat "cookies en andere site data" klik hierop.
 
-Hier kun je aangeven welke cookies je toestaat of niet.
+Hier kun je aangeven welke cookies je toestaat of niet. (dit verwijderd je cookies niet)
 
 ## Bronnen
 [What Are Cookies & Why Are They Important](https://www.websitepolicies.com/blog/cookies#:~:text=The%20stolen%20cookies%20allow%20the,personal%20information%20to%20malicious%20users.)
