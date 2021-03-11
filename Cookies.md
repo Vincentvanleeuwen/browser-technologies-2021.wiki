@@ -52,7 +52,7 @@ Even ter referentie, de website wanneer cookies aanstaan:
 Je ziet hier dat de grijze vlakken nu ingevuld zijn, en er een hele andere layout is toegepast.
 
 ### Gyazo
-Tijdens het maken van screenshots terwijl ik mijn cookies uit had staan kwam ik erachter dat ik de screenshots die ik heb genomen helemaal niet meer kan bekijken zonder cookies. De normale website van [gyazo](gyazo.com) is echter wel volledig functioneel, maar dat is dan ook een statische website.
+Tijdens het maken van screenshots terwijl ik mijn cookies uit had staan kwam ik erachter dat ik de screenshots die ik heb genomen helemaal niet meer kan bekijken zonder cookies. De normale website van [gyazo](https://gyazo.com) is echter wel volledig functioneel, maar dat is dan ook een statische website.
 ![Gyazo Screenshot page](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/gyazo1.png)
 ![Gyazo homepagina zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/gyazo2.png)
 
