@@ -35,33 +35,33 @@ Als je erg op je privacy bent is het niet verstandig om cookies te gebruiken. De
 
 ### Amazon
 Laten we beginnen met een bekende, amazon.nl.
-![Amazon zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/amazon1.jpg)
+![Amazon zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/amazon1.jpg?raw=true)
 Op het eerste gezicht lijkt er niet zo veel aan de hand, tot dat je probeert om de cookie melding uit te schakelen- dat kan niet.
 Wanneer je vervolgens verder kijkt en een mooi product hebt gevonden om te kopen klik je op bestellen en krijg je dit scherm te zien:
  
-![Amazon inloggen zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/amazon2.png)
+![Amazon inloggen zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/amazon2.png?raw=true)
 Je kunt dus letterlijk geen producten bestellen als je cookies blokkeert op je browser.
 
 ### Reddit
 Reddit is een forum met veel verschillende onderwerpen. De site zonder cookies ziet er dus heel anders uit dan de site met cookies.
-![Reddit zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/reddit1.png)
+![Reddit zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/reddit1.png?raw=true)
 
 Als je reddit opent zonder cookies zie je dus een aantal grijze vlakken waar helemaal niks in staat. Alleen de non-gepersonaliseerde elementen staan op de pagina.
 Even ter referentie, de website wanneer cookies aanstaan:
-![Reddit met cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/reddit2.png)
+![Reddit met cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/reddit2.png?raw=true)
 Je ziet hier dat de grijze vlakken nu ingevuld zijn, en er een hele andere layout is toegepast.
 
 ### Gyazo
 Tijdens het maken van screenshots terwijl ik mijn cookies uit had staan kwam ik erachter dat ik de screenshots die ik heb genomen helemaal niet meer kan bekijken zonder cookies. De normale website van [gyazo](https://gyazo.com) is echter wel volledig functioneel, maar dat is dan ook een statische website.
-![Gyazo Screenshot page](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/gyazo1.png)
-![Gyazo homepagina zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/gyazo2.png)
+![Gyazo Screenshot page](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/gyazo1.png?raw=true)
+![Gyazo homepagina zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/gyazo2.png?raw=true)
 
 ### TinyPNG
 TinyPNG past ook zijn content aan wanneer cookies geblokkeerd worden.
-![TinyPNG zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/tree/master/img/tinypng.png)
+![TinyPNG zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/tinypng.png?raw=true)
 De site denkt dat we een oude browser gebruiken omdat we cookies blokkeren, daarom staat overal op de pagina "try a new browser!".
 Ter referentie:
-![TinyPNG met cookies](tinypng.png)
+![TinyPNG met cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/tinypng.png?raw=true)
 
 ## Bronnen
 [What Are Cookies & Why Are They Important](https://www.websitepolicies.com/blog/cookies#:~:text=The%20stolen%20cookies%20allow%20the,personal%20information%20to%20malicious%20users.)
