@@ -1,0 +1,37 @@
+<!---
+Elke student onderzoekt 2 features
+Zoek uit welke problemen de features kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
+Zoek uit hoe je dit kunt testen (hoe kun je een feature ‘uitzetten’)
+Vind een aantal sites waar dit ook problemen oplevert (uit je directe omgeving)
+Beschrijf hoe je dit kan fixen
+-->
+# Cookies
+
+Cookies zijn kleine bestandjes met tekst die op de computer van de gebruiker worden opgeslagen. Ze kunnen maar maximaal bestaan uit 4kb, dit betekent dat het niet mogelijk is om grote stukken data op te slaan.
+Het wordt bijvoorbeeld gebruikt om te onthouden wat er is ingevuld in een formulier dat je nog niet hebt afgerond. Wanneer de gebruiker op een later moment de site weer opent, staan de velden die de gebruiker bij de vorige sessie had ingevuld nog steeds in het formulier.
+
+Er zijn drie type cookies
+- Session cookies
+  Worden vaak gebruikt door de overheid en banken. De cookies zullen na een bepaalde tijd automatisch verwijderd worden.
+- Permanent cookies
+  Deze cookies zul je handmatig moeten verwijderen. Ze worden vaak gebruikt om gebruikersdata te onthouden zoals "keep me logged in" en "remember me".
+- Third-party cookies
+  Dit zijn vooral marketing en advertentie cookies. Vaak zitten deze cookies in sites in de vorm van banners.
+
+Op vrijwel alle sites tegenwoordig krijg je een cookie melding, iedereen klikt blindeloos op het accepteren van de cookies, maar wat voor het effect het daadwerkelijk heeft weten we niet. Vandaar dat ik dit ga onderzoeken door naar verschillende sites te kijken en wat het effect van cookies en geen cookies heeft op de site.
+
+
+## Mogelijke problemen
+
+Door gebruik te maken van cookies maak je jezelf een makkelijker doelwit voor hackers. De cookies onthouden jouw wachtwoord in een bestand op jouw computer. Dit betekend dat hackers gemakkelijk al deze bestanden kunnen uitlezen om zo je gevoelige data te stelen.
+
+Hiernaast bestaan er ook zogenaamde malicious cookies. Deze cookies zijn bestemd als spyware en verkopen jouw cookies door aan mensen die vervolgens spam mails sturen.
+
+Ook kunnen cookies ervoor zorgen dat je internet slomer wordt als je teveel cookies hebt opgeslagen. Als de cookies verwijderd worden zorgt dit er weer voor dat de websites waar jij vaak naar toe gaat minder snel laden. Dit komt omdat zonder cookies moet de site alle content opnieuw laden, dit zorgt voor de lange laad tijd.
+
+Als je erg op je privacy bent is het niet verstandig om cookies te gebruiken. De cookies kunnen zo al je stappen volgen. Misschien is het in dat geval beter dat je in incognito modus gaat browsen, incognito modus gebruikt namelijk geen cookies.
+
+## Bronnen
+[What Are Cookies & Why Are They Important](https://www.websitepolicies.com/blog/cookies#:~:text=The%20stolen%20cookies%20allow%20the,personal%20information%20to%20malicious%20users.)
+[What Happens When You Delete Cookies?](https://smallbusiness.chron.com/happens-delete-cookies-52972.html)
+[https://www.thrillist.com/tech/nation/how-to-clear-delete-cookies](https://www.thrillist.com/tech/nation/how-to-clear-delete-cookies)
