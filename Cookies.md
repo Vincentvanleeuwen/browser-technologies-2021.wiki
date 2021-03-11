@@ -36,4 +36,4 @@ Als je erg op je privacy bent is het niet verstandig om cookies te gebruiken. De
 
 [What Happens When You Delete Cookies?](https://smallbusiness.chron.com/happens-delete-cookies-52972.html)
 
-[https://www.thrillist.com/tech/nation/how-to-clear-delete-cookies](https://www.thrillist.com/tech/nation/how-to-clear-delete-cookies)
+[What the Hell Are Cookies, and Why Should You Delete Them?](https://www.thrillist.com/tech/nation/how-to-clear-delete-cookies)
