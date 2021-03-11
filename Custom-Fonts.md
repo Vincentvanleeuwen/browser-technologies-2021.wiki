@@ -36,7 +36,7 @@ Het scheelt dus circa 45ms.
 ## Hoe schakel je fonts uit?
 
 Er zijn een aantal manieren. Het makkelijkste is om gebruik te maken van de extension uBlock origin.
-[uBlock Origin Interface]()
+[uBlock Origin Interface](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/ublock.png?raw=true)
 Je kunt de extension openen via het icoon vlak naast het menu rechtsboven.
 Vervolgens kun je op het icoon met de letters klikken om remote fonts uit te schakelen.
 
