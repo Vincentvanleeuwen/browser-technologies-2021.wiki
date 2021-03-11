@@ -1,11 +1,11 @@
 ### Custom Fonts uitschakelen op Google Chrome
 
 Custom fonts zijn lettertypes die je extern in laad op een website. 
-Denk hierbij bijvoorbeeld aan google fonts
+Denk hierbij bijvoorbeeld aan Google Fonts
 ```html
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
 ```
-@font-face 
+of aan @font-face 
 ```css
 @font-face {
   font-family: "Open Sans";
@@ -14,6 +14,24 @@ Denk hierbij bijvoorbeeld aan google fonts
 }
 ```
 en andere manieren om lettertypes in te laden.
+
+## Mogelijke problemen
+
+Het zou er voor kunnen zorgen dat het er iets minder gelikt uit zou kunnen zien dan zou horen.
+Er zou bijvoorbeeld wat tekst uit een vlak kunnen lopen, of dat er te veel witruimte op een plek ontstaat. 
+
+## Voorbeelden
+
+In het volgende voorbeeld zie je de snelheid van het laden van de fonts in de website.
+
+![](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/fontsjellypepper.png?raw=true)
+
+Het komt in totaal uit op 45ms voor het laden van alle fonts. 
+
+![](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/fontsjellypepper2.png?raw=true)
+
+Het scheelt dus circa 45ms.
+
 
 ## Hoe schakel je fonts uit?
 
