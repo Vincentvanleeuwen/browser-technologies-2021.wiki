@@ -61,7 +61,7 @@ TinyPNG past ook zijn content aan wanneer cookies geblokkeerd worden.
 ![TinyPNG zonder cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/tinypng.png?raw=true)
 De site denkt dat we een oude browser gebruiken omdat we cookies blokkeren, daarom staat overal op de pagina "try a new browser!".
 Ter referentie:
-![TinyPNG met cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/tinypng.png2?raw=true)
+![TinyPNG met cookies](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/tinypng2.png?raw=true)
 
 ## Uitzetten van cookies
 
