@@ -20,18 +20,31 @@ en andere manieren om lettertypes in te laden.
 Het zou er voor kunnen zorgen dat het er iets minder gelikt uit zou kunnen zien dan zou horen.
 Er zou bijvoorbeeld wat tekst uit een vlak kunnen lopen, of dat er te veel witruimte op een plek ontstaat. 
 
+Iconen worden niet ingeladen, als er dus geen labels bij de iconen staan weet je niet waar deze iconen naartoe leiden of voor staan.
+
 ## Voorbeelden
 
 In het volgende voorbeeld zie je de snelheid van het laden van de fonts in de website.
 
-![](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/fontsjellypepper.png?raw=true)
+![JellyPepper zonder fonts](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/fontsjellypepper.png?raw=true)
 
 Het komt in totaal uit op 45ms voor het laden van alle fonts. 
 
-![](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/fontsjellypepper2.png?raw=true)
+![JellyPepper Met fonts](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/fontsjellypepper2.png?raw=true)
 
 Het scheelt dus circa 45ms.
 
+![Diviners met fonts](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/diviners.png?raw=true)
+
+Alhoewel deze website minder fonts gebruikt, zie je toch dat er ook verschil zit in lettertypes. Met maar drie lettertypes om te laden zit de laad tijd al op 156ms.
+
+![Haslam met fonts](https://github.com/Vincentvanleeuwen/browser-technologies-2021/blob/master/img/haslam.png?raw=true)
+
+Haslam maakt gebruik van een iconfont. Je ziet ook gelijk dat het erg verandert qua laad tijd. Voor een iconfont wordt er bij Haslam 943ms gewacht!
+Dit totaal maakt het wachten 1351ms. Dit kan er dus snel voor zorgen dat de website slomer gaat laden.
+
+In de meeste gevallen valt het dus mee hoeveel verschil in laad tijd er is.
+Zodra er gebruik wordt gemaakt van een iconfont zal dit wel invloed hebben op hoe snel de website laad.
 
 ## Hoe schakel je fonts uit?
 
